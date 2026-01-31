@@ -1,0 +1,106 @@
+/* RESET & GENERAL */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+a { text-decoration: none; color: inherit; }
+.btn { display:inline-block; background:#e63946; color:white; padding:12px 25px; border-radius:5px; transition:0.3s;}
+.btn:hover { background:#d62828; }
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1571902943202-507ec2618e8f") center/cover no-repeat;
+  color: white;
+  position: relative;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 25px 80px; background: rgba(0,0,0,0.5);
+  position: relative;
+}
+.nav ul { list-style: none; display: flex; gap:30px; }
+.nav a { color:white; font-weight:500; transition:0.3s; }
+.nav a:hover { color:#e63946; }
+.logo { font-size:1.8rem; font-weight:bold; }
+.logo span { color:#e63946; }
+
+/* HAMBURGER MOBILE */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+}
+
+#menu-toggle { display:none; }
+
+.nav-links {
+  display: flex;
+  gap:30px;
+}
+
+#menu-toggle:checked + .hamburger + .nav-links {
+  display: flex;
+  flex-direction: column;
+  background: rgba(0,0,0,0.9);
+  position: absolute;
+  top:70px; right:0; width:200px;
+  padding:20px;
+}
+
+/* HERO CONTENT */
+.hero-content { text-align:center; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); }
+.hero-content h3 { font-size:1.5rem; letter-spacing:2px; }
+.hero-content h2 { font-size:3rem; margin-top:15px; }
+.hero-content h2 span { color:#e63946; }
+.hero-content .btn { margin-top:25px; }
+
+/* SECTIONS */
+.section { padding:80px 50px; text-align:center; }
+.section h2 { font-size:2.5rem; margin-bottom:50px; }
+.section h2 span { color:#e63946; }
+
+/* DARK SECTIONS */
+.dark { background:#111; color:white; }
+
+/* CARDS */
+.cards { display:flex; justify-content:center; gap:40px; flex-wrap:wrap; }
+.card, .trainer { background:white; border-radius:10px; padding:20px; width:250px; text-align:center; transition:0.3s; }
+.card img, .trainer img { width:100%; border-radius:10px; }
+.card:hover, .trainer:hover { transform:translateY(-10px); }
+
+/* TABLES */
+table { width:70%; margin:auto; border-collapse:collapse; }
+th, td { border:1px solid #ccc; padding:12px; }
+th { background:#e63946; color:white; }
+
+/* CONTACT FORM */
+.contact-form { display:flex; flex-direction:column; gap:20px; width:50%; margin:auto; }
+.contact-form input, .contact-form textarea { padding:12px; border-radius:5px; border:1px solid #ccc; font-size:1rem; }
+.contact-form textarea { resize:vertical; min-height:120px; }
+
+/* FOOTER */
+footer { background:#111; color:white; text-align:center; padding:25px 0; }
+
+/* CLASS IMAGE */
+.class-img { width:60%; margin-top:30px; border-radius:10px; }
+
+/* RESPONSIVE */
+@media (max-width:1200px) { .hero-content h2 { font-size:2.5rem; } }
+@media (max-width:900px) {
+  .nav-links { display:none; flex-direction:column; gap:20px; }
+  .hamburger { display:block; }
+  .cards { flex-direction:column; align-items:center; }
+  .contact-form { width:80%; }
+  .hero-content h2 { font-size:2rem; }
+}
+@media (max-width:600px) {
+  .hero-content h3 { font-size:1.2rem; }
+  .hero-content h2 { font-size:1.5rem; }
+  .nav { padding:15px 20px; }
+  .cards { gap:20px; }
+}
